@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SONORA | Your Sound. Your Space.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h1 class="logo">SONORA.</h1>
+
+            <nav>
+                <a href="#" class="active">Home</a>
+                <a href="#">Explore</a>
+                <a href="#">Your Library</a>
+            </nav>
+
+            <div class="sidebar-playlists">
+                <h3>Your Playlists</h3>
+                <a href="#">Liked Songs</a>
+                <a href="#">Recently Played</a>
+                <a href="#">My Playlist</a>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <input type="text" placeholder="Search songs, artists...">
+
+                <div class="profile">
+                    <span>Welcome back!</span>
+                </div>
+
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome">
+
+                <p>YOUR DAILY SOUNDTRACK</p>
+
+                <h2>Music for every mood.</h2>
+
+                <p>Discover songs that feel like you.</p>
+
+                <button>Explore Music</button>
+
+           
+<section class="playlist-section">
+
+    <h2>Made For You</h2>
+
+    <div class="playlist-container" id="song-container">
+
+    </div>
+
+</section>
+
+
+        </main>
+
+    </div>
+
+    <!-- Music Player -->
+   
+<footer class="music-player">
+
+    <div class="song-info">
+        <h4 id="current-song">Choose a song</h4>
+        <p id="current-artist">SONORA Player</p>
+    </div>
+
+    <div class="player-controls">
+        <button id="previous-btn">⏮</button>
+        <button id="play-btn">▶</button>
+        <button id="next-btn">⏭</button>
+    </div>
+
+    <div class="volume">
+        Volume
+        <input type="range" id="volume-control"
+               min="0" max="100" value="50">
+    </div>
+
+</footer>
+
+<audio id="audio-player"></audio>
+
+
+    <script src="js/songs.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
